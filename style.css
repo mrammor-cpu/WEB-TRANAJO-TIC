@@ -1,0 +1,47 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+
+.titulo{
+background:#FFFFFF;
+
+}
+h1{
+   margin-left: 635px;
+   margin-right: 635px;
+   padding: 10px;
+  color: Black;
+}
+.parrafo-1{
+background:#FFFFFF;
+}
+
+.texto{
+  margin-left: 635px;
+  margin_right:635px;
+  padding: 10px;
+  color: black;
+  font-size: 20px;
+}
+.imagen{
+  background:#FFFFFF;
+}
+img{
+ margin-left: 635px;
+}
+body {
+  font-family: 'Impact", sans-serif;
+}
+
+
+/* Estilo normal (claro) */
+body {
+  background: white;
+  color: black;
+  transition: all 0.3s ease;
+}
